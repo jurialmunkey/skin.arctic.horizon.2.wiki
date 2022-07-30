@@ -4,7 +4,7 @@ The fundamental design principle of Arctic Horizon 2 is a focus on space and con
 
 Space allows elements to breathe and provides a clear sense of visual hierarchy. Space is calming. Space invokes imagination and a sense of freedom to explore without information overload. Space improves usability by drawing important elements into focus through clear grouping of elements. 
 
-Consistency of place further develops the visual hierarchy. As the user explores, a calm sense of familiarity and trust quickly develops.
+Consistency of place further develops the visual hierarchy. As the user explores, a calm sense of familiarity and trust quickly develops. Consistency is reassuring and intuitive. Consistency improves usability because elements can be immediately located and the interface becomes intuitive to navigate.
 
 **The Grid**
 
