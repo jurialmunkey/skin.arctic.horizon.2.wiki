@@ -8,7 +8,7 @@ Consistency of place further develops the visual hierarchy. As the user explores
 
 **The Grid**
 
-Underpinning the focus on space and place is a 40px grid. The visual hierarchy is defined by groups separated by two gridlines (80px of space). All screen edges also provide two gridlines of spacing. Having two gridlines of space allows for an overflow were elements might peek from edges to indicate that content continues offscreen.
+Underpinning the focus on space and place is a 40px grid. The visual hierarchy is defined by grouped elements taking one or two gridlines of vertical space. Each element group is separated by two gridlines. All screen edges also provide two gridlines of spacing. Having two gridlines of space allows for an overflow were elements might peek from edges to indicate that content continues offscreen. Focus on the main screen elements is further emphasised through left alignment.
 
 ![screenshot00117](https://user-images.githubusercontent.com/4618719/181918470-e507dcf1-6a75-43e6-b549-15d56c3b29c9.png)
 
