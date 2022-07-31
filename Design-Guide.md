@@ -1,4 +1,4 @@
-# Design Guide
+# Space and Place
 
 The fundamental design principle of Arctic Horizon 2 is a focus on space and consistency of place. 
 
